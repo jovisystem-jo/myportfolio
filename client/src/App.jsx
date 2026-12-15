@@ -15,7 +15,7 @@ const projects = [
     title: "SALeMS Legalis — Legislation Management System",
     description:
       "SALeMS Legalis is a digital legislation management system developed to support the management, maintenance and publication of Sarawak legislation. During my industrial internship at Sarawak Information Systems Sdn. Bhd. (SAINS), I contributed to developing and enhancing several system modules, focusing on frontend development, backend API integration and database operations.",
-    image: "/image/projects/salems-1.png",
+    image: `${import.meta.env.BASE_URL}image/projects/salems-1.png`,
     points: [
       "Compare Versions – Developed functionality to compare different legislation versions using Inline View and Split View, with visual highlighting for added, removed and modified content.",
       "Version History – Enhanced the display of legislation version records and identification of the current version.",
@@ -43,7 +43,7 @@ const projects = [
     title: "RECLAIM — Smart Lost & Found System for University Life",
     description:
       "RECLAIM is a web-based lost and found management system developed to help university students and staff report, search for and recover lost belongings. It uses a Smart Matching Technique to identify potential matches between lost and found items, making the recovery process more organised, efficient and secure.",
-    image: "/image/projects/reclaim.png",
+    image: `${import.meta.env.BASE_URL}image/projects/reclaim.png`,
     points: [
       "Lost & Found Reporting – Allows students and staff to submit lost and found item reports with descriptions, images, categories, time and location.",
       "Smart Matching Technique – Identifies potential matches between lost and found reports using item categories, keywords, images, time and location.",
@@ -70,7 +70,7 @@ const projects = [
     title: "Network Upgrade Project",
     description:
       "Participated in a network infrastructure upgrade project at Press Metal Sarawak Sdn. Bhd. from October 2023 to January 2024. The project aimed to replace legacy network equipment, improve connectivity and enhance network performance across the company's departments.",
-    image: "/image/projects/network.jpeg",
+    image: `${import.meta.env.BASE_URL}image/projects/network.jpeg`,
     points: [
       "Network Planning – Supported the planning and scheduling of network upgrade activities.",
       "Hardware Upgrade – Involved in replacing legacy network switches and upgrading network infrastructure.",
@@ -97,7 +97,7 @@ const projects = [
     title: "AgroShare — Agricultural Barter Mobile Application",
     description:
       "AgroShare is a community-based mobile application developed to connect small-scale farmers through an agricultural barter system. It allows farmers to exchange agricultural products directly, share farming information and communicate with other farmers without relying on middlemen.",
-    image: "/image/projects/agroshare.jpeg",
+    image: `${import.meta.env.BASE_URL}image/projects/agroshare.jpeg`,
     points: [
       "Agricultural Product Exchange – Allows farmers to upload product posts and exchange agricultural products through a barter system.",
       "Community Groups – Enables users to create, search, join and leave farming communities.",
@@ -233,7 +233,7 @@ function App() {
           </div>
           <aside className="intro-card">
             <div className="avatar">
-              <img src="/image/projects/profile.jpeg" alt="My profile photo" />
+              <img src={`${import.meta.env.BASE_URL}image/projects/profile.jpeg`} alt="My profile photo" />
             </div>
             <p className="card-eyebrow">A LITTLE INTRODUCTION</p>
             <h2>Software Engineer in progress.</h2>
@@ -461,7 +461,7 @@ function App() {
 
               <div className="resume-actions">
                 <a
-                  href="/document/Resume.pdf"
+                  href={`${import.meta.env.BASE_URL}document/Resume.pdf`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="resume-open-button"
@@ -481,7 +481,7 @@ function App() {
 
             <div className="resume-document">
               <iframe
-                src="/document/Resume.pdf#toolbar=1&navpanes=0&view=FitH"
+                src={`${import.meta.env.BASE_URL}document/Resume.pdf#toolbar=1&navpanes=0&view=FitH`}
                 title="Jody Adilla Resume"
                 loading="lazy"
               />
