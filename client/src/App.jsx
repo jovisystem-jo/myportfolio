@@ -223,7 +223,7 @@ function App() {
             </div>
             <div className="social-links">
               <a href="https://github.com/jovisystem-jo" target="_blank" rel="noreferrer">GitHub ↗</a>
-              <a href="https://www.linkedin.com/in/jodyadilla" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+              <a href="https://www.linkedin.com/in/jody-adilla-026302256" target="_blank" rel="noreferrer">LinkedIn ↗</a>
               <a href="mailto:jodyadilla442@gmail.com">Email ↗</a>
             </div>
           </div>
