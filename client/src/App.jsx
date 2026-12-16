@@ -11,7 +11,7 @@ const skills = [
 const projects = [
   {
     number: "01",
-    label: "INDUSTRIAL INTERNSHIP – SAINS",
+    label: "INDUSTRIAL INTERNSHIP – SAINS, 2026-2027",
     title: "SALeMS Legalis — Legislation Management System",
     description:
       "SALeMS Legalis is a digital legislation management system developed to support the management, maintenance and publication of Sarawak legislation. During my industrial internship at Sarawak Information Systems Sdn. Bhd. (SAINS), I contributed to developing and enhancing several system modules, focusing on frontend development, backend API integration and database operations.",
@@ -39,7 +39,7 @@ const projects = [
   },
   {
     number: "02",
-    label: "DEGREE FINAL YEAR PROJECT",
+    label: "DEGREE FINAL YEAR PROJECT, 2026",
     title: "RECLAIM — Smart Lost & Found System for University Life",
     description:
       "RECLAIM is a web-based lost and found management system developed to help university students and staff report, search for and recover lost belongings. It uses a Smart Matching Technique to identify potential matches between lost and found items, making the recovery process more organised, efficient and secure.",
@@ -66,7 +66,7 @@ const projects = [
   },
   {
     number: "03",
-    label: "IT PROJECT – PRESS METAL SARAWAK",
+    label: "IT PROJECT – PRESS METAL SARAWAK, 2023-2024",
     title: "Network Upgrade Project",
     description:
       "Participated in a network infrastructure upgrade project at Press Metal Sarawak Sdn. Bhd. from October 2023 to January 2024. The project aimed to replace legacy network equipment, improve connectivity and enhance network performance across the company's departments.",
@@ -93,7 +93,7 @@ const projects = [
   },
   {
     number: "04",
-    label: "DIPLOMA FINAL YEAR PROJECT",
+    label: "DIPLOMA FINAL YEAR PROJECT, 2023",
     title: "AgroShare — Agricultural Barter Mobile Application",
     description:
       "AgroShare is a community-based mobile application developed to connect small-scale farmers through an agricultural barter system. It allows farmers to exchange agricultural products directly, share farming information and communicate with other farmers without relying on middlemen.",

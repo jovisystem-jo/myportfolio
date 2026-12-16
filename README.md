@@ -1,38 +1,113 @@
-# Software Engineer Portfolio — React + Node.js
+# Jody Adilla Pau | Software Engineer Portfolio
 
-A responsive, light-theme portfolio built with React (Vite) and a small Node.js/Express API.
+A personal portfolio website showcasing my background, education, technical skills, projects, and experience in software engineering and web development.
 
-## Requirements
-- Node.js 18+ and npm
+Built with **React, Vite, and Node.js**, featuring a responsive layout and a clean, modern light-theme design.
 
-## Run locally
+## Live Website
 
-Open a terminal in this project folder:
+[View My Portfolio](https://jovisystem-jo.github.io/myportfolio/)
+
+## Technologies Used
+
+**Frontend**
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+
+**Backend**
+- Node.js
+- Express.js
+
+## Featured Projects
+
+### 1. SALeMS Legalis
+A Legislation Management System developed to support the digital management and publication of Sarawak legislation.
+
+**Technologies:** Next.js, React, TypeScript, PHP, MySQL
+
+### 2. RECLAIM – Smart Lost & Found
+A smart lost-and-found platform designed to improve the process of reporting, searching for, and recovering lost items within a university environment.
+
+### 3. AgroShare
+A project focused on connecting users through an agricultural sharing platform.
+
+### 4. Network Upgrade
+A networking project involving network infrastructure planning and implementation.
+
+*Project descriptions and visuals are provided for portfolio presentation. Any confidential company information, internal source code, or restricted project materials are excluded.*
+
+## Features
+
+- Responsive portfolio layout
+- Personal introduction and professional background
+- Education and experience timeline
+- Technical skills showcase
+- Featured project gallery
+- Resume preview
+- Contact section
+
+## Run Locally
+
+**Requirements**
+- Node.js 18 or later
+- npm
+
+Clone the repository:
 
 ```bash
-npm install
+git clone https://github.com/jovisystem-jo/myportfolio.git
+cd myportfolio
+```
+
+Install dependencies:
+
+```bash
 npm run install:all
+```
+
+Start the development servers:
+
+```bash
 npm run dev
 ```
 
-Then open the Vite URL shown in the terminal (normally http://localhost:5173).
-The React development server proxies `/api` requests to the Express server at port 5000.
+The frontend will normally be available at:
 
-If you prefer separate terminals:
-1. `cd server && npm install && npm run dev`
-2. `cd client && npm install && npm run dev`
+```text
+http://localhost:5173
+```
 
-## Contact form
-The Express API validates the contact form and logs submissions to the server terminal. It does **not** send email or persist messages. For production, connect a trusted email provider or database, add rate limiting and spam protection, and configure CORS for your deployed frontend domain.
+The Express backend runs on port `5000`, with the frontend development server proxying `/api` requests to it.
 
-## Personalise before publishing
-In `client/src/App.jsx`, replace:
-- `Your Name` and `YN` with your preferred name and initials.
-- `your.email@example.com` with your professional email.
-- GitHub and LinkedIn placeholder URLs with your actual profile URLs.
-- Internship dates and education status with your official details.
+## Production Build
 
-The project summaries reflect the internship contributions you described. Confirm what SAINS permits you to disclose; do not publish confidential screenshots, source code, data, or internal system details. The project visuals are CSS illustrations, not production screenshots.
+To generate the production frontend build:
 
-## Production build
-Run `npm run build`. The static frontend output is generated in `client/dist`. Deploy the frontend and Express API to hosting that supports Node.js, and configure the API URL/proxy appropriately for production.
+```bash
+npm run build
+```
+
+The generated static files are available in:
+
+```text
+client/dist
+```
+
+## Deployment
+
+This portfolio is deployed using **GitHub Pages**.
+
+The deployment workflow is automated through GitHub Actions. Whenever changes are pushed to the `main` branch, GitHub Actions builds the React application and deploys the generated files to GitHub Pages.
+
+Live URL:
+
+https://jovisystem-jo.github.io/myportfolio/
+
+## Contact
+
+Feel free to connect with me regarding software engineering opportunities, collaborations, or professional discussions.
+
+**GitHub:** https://github.com/jovisystem-jo
