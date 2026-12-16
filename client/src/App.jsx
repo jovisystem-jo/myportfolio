@@ -175,26 +175,22 @@ function App() {
   const [feedback, setFeedback] = useState("");
 
   const update = (event) => setForm({ ...form, [event.target.name]: event.target.value });
-
-  async function submitContact(event) {
+  
+  function submitContact(event) {
     event.preventDefault();
-    setSending(true);
-    setFeedback("");
-    try {
-      const response = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form)
-      });
-      const result = await response.json();
-      if (!response.ok) throw new Error(result.message || "Unable to submit your message.");
-      setFeedback("Thanks! Your message has been received by this demo server.");
-      setForm({ name: "", email: "", message: "" });
-    } catch (error) {
-      setFeedback(error.message || "Something went wrong. Please try again.");
-    } finally {
-      setSending(false);
-    }
+
+    const subject = encodeURIComponent(
+      `Portfolio Contact - ${form.name}`
+    );
+
+    const body = encodeURIComponent(
+      `Name: ${form.name}\n` +
+      `Email: ${form.email}\n\n` +
+      `Message:\n${form.message}`
+    );
+
+    window.location.href =
+      `mailto:jodyadilla442@gmail.com?subject=${subject}&body=${body}`;
   }
 
   const closeMenu = () => setMenuOpen(false);
@@ -501,9 +497,9 @@ function App() {
               <label>Your name<input name="name" value={form.name} onChange={update} required placeholder="Name" /></label>
               <label>Email address<input name="email" type="email" value={form.email} onChange={update} required placeholder="you@example.com" /></label>
               <label>Message<textarea name="message" value={form.message} onChange={update} required rows="4" placeholder="Tell me a little about your message..." /></label>
-              <button className="button form-button" type="submit" disabled={sending}>{sending ? "Sending..." : "Send message ↗"}</button>
+              <button className="button form-button" type="submit"> Send message ↗ </button>
               {feedback && <p className="form-feedback" role="status">{feedback}</p>}
-              <p className="form-hint">Demo form: the Node.js server validates and logs submissions. Connect an email service to receive messages in your inbox.</p>
+              <p className="form-hint"> Clicking Send Message will open your email application with your message prepared. </p>
             </form>
           </div>
         </section>
