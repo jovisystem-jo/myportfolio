@@ -216,7 +216,7 @@ function App() {
             <div className="availability"><span /> Open to Software Engineering opportunities</div>
             <p className="overline">SOFTWARE ENGINEERING · WEB/MOBILE DEVELOPMENT</p>
             <h1>Building useful ideas into <span>digital experiences.</span></h1>
-            <p className="lead">Hi, I'm <strong>Jody Adilla</strong> — a Software Engineering student and web developer interested in building reliable, user-friendly applications. I enjoy working across the frontend, backend and database layers to turn real problems into practical solutions.</p>
+            <p className="lead">Hi, I'm <strong>Jody Adilla</strong> — a Software Engineering and web developer interested in building reliable, user-friendly applications. I enjoy working across the frontend, backend and database layers to turn real problems into practical solutions.</p>
             <div className="hero-actions">
               <a className="button primary" href="#projects">Explore my work <span>↗</span></a>
               <a className="button secondary" href="#contact">Get in touch</a>
@@ -464,7 +464,7 @@ function App() {
                 >
                   Open PDF ↗
                 </a>
-                
+
                 <a
                   href={`${import.meta.env.BASE_URL}document/Resume.pdf`}
                   download="Jody_Adilla_Resume.pdf"
