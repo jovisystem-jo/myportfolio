@@ -464,9 +464,9 @@ function App() {
                 >
                   Open PDF ↗
                 </a>
-
+                
                 <a
-                  href="/document/Resume.pdf"
+                  href={`${import.meta.env.BASE_URL}document/Resume.pdf`}
                   download="Jody_Adilla_Resume.pdf"
                   className="resume-download-button"
                 >
